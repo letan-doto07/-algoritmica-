@@ -1,0 +1,6 @@
+# Archivos generados
+*.exe
+*.out
+
+# Configuración local de VS Code
+.vscode/
