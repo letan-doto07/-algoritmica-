@@ -1,27 +1,12 @@
-# Actividad 09 - Algorítmica
+Profesores: York
+Descripción del Proyecto:
+en esta actividad hicimos diagramas de flujos y el Pseudocódigo Estructurado
 
-Proyecto escolar desarrollado para la materia de Algorítmica.
-
-## Estructura del repositorio
-
-- `src/main.cpp`: código fuente resuelto de referencia.
-- `docs/`: informe técnico en formato PDF.
-- `capturas/`: imágenes que muestran la ejecución del programa.
-- `.gitignore`: excluye binarios y archivos locales de VS Code.
-- `LICENSE`: licencia MIT.
-
-## Compilación y ejecución
-
-Desde la raíz del proyecto:
-
-```bash
-g++ src/main.cpp -o programa
-./programa
-```
-
-En Windows con MinGW:
-
-```bash
-g++ src/main.cpp -o programa.exe
-programa.exe
-```
+Integrantes 
+Apellido, Nombre - León Melgarejo
+Requisitos e Instalación
+Tener instalado Python  y Git.
+Clonar el repositorio:
+git clone https: https://github.com/letan-doto07/algoritmica
+Instalar Flask desde la terminal de VSCode:
+pip install flask
